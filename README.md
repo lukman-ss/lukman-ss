@@ -20,59 +20,15 @@ Tools and technologies across my repositories and daily work.
 
 **Languages**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)
-
-![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)
-
-![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)&nbsp;&nbsp;&nbsp;&nbsp;![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
 
 **Frameworks & Platforms**
 
-![ballo](https://img.shields.io/badge/ballo-00ADD8?logo=go&logoColor=white)
-
-![Buffalo](https://img.shields.io/badge/Buffalo-00ADD8?logo=go&logoColor=white)
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=spring-boot&logoColor=white)
-
-![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-EF4223?logo=codeigniter&logoColor=white)
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-
-![Livewire](https://img.shields.io/badge/Livewire-004D98?logo=livewire&logoColor=white)
-
-![Filament](https://img.shields.io/badge/Filament-F05347?logo=filament&logoColor=white)
-
-![moke](https://img.shields.io/badge/moke-3178C6?logo=typescript&logoColor=white)
-
-![PySide6](https://img.shields.io/badge/PySide6-3776AB?logo=python&logoColor=white)
-
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![ballo](https://img.shields.io/badge/ballo-00ADD8?logo=go&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Buffalo](https://img.shields.io/badge/Buffalo-00ADD8?logo=go&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=spring-boot&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-EF4223?logo=codeigniter&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Livewire](https://img.shields.io/badge/Livewire-004D98?logo=livewire&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Filament](https://img.shields.io/badge/Filament-F05347?logo=filament&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![moke](https://img.shields.io/badge/moke-3178C6?logo=typescript&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![PySide6](https://img.shields.io/badge/PySide6-3776AB?logo=python&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 
 **Databases & Tools**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white)
-
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F2D?logo=apache-kafka&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F2D?logo=apache-kafka&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ---
 
