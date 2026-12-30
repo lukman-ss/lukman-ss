@@ -40,6 +40,10 @@ Pick a domain to see details and related repositories:
 - [Data Engineer](./role/Data%20Engineer/INDEX.md) — ETL, big data, silukman_* image/video enhancer & vectorizer
 - [Full-Stack Engineer](./role/Full-Stack%20Engineer/INDEX.md) — ERP, shmsApp, digital library, CMMS online workshop app
 - [Machine Learning](./role/Machine%20Learning/INDEX.md) — image enhancement, color grading, video enhancer
+- [DevOps Engineer](./role/DevOps%20Engineer/INDEX.md) — Docker, Kafka, CI/CD, shell automation
+- [Security Researcher](./role/Security%20Researcher/INDEX.md) — vulnerability analysis, secure coding
+- [Android Developer](./role/Android%20Developer/INDEX.md) — native Android mobile apps
+- [IT Manager](./role/IT%20Manager/INDEX.md) — team leadership, project management, systems analysis
 - [Researcher](./role/Researcher/INDEX.md) — journal publications & thesis
 
 ---

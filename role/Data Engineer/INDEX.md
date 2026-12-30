@@ -1,16 +1,33 @@
 # Role: Data Engineer
 
-Processing large-scale data, building ETL pipelines, big data infrastructure, data warehouse, and web scraping automation for real-time data collection.
+Processing large-scale data, building ETL pipelines, big data infrastructure, data warehouse, and web scraping automation for real-time data collection. Experience at dibimbing.id on ETL pipelines, data warehouse, and data pipelines.
 
-At dibimbing.id: ETL pipelines for data integration and consolidation, big data infrastructure, data warehouse, and data pipelines.
+## 🖼️ silukman_* Image & Media Tools (Python)
 
-**Related repos:**
-- [silukman_image_vectorizer](https://github.com/lukman-ss/silukman_image_vectorizer) — Image Vectorizer (Python/PySide6), headless CLI + GUI batch processing
-- [silukman_image_enhancer](https://github.com/lukman-ss/silukman_image_enhancer) — Image enhancement
-- [silukman_video_enhancer](https://github.com/lukman-ss/silukman_video_enhancer) — Video enhancement
-- [silukman_file_converter](https://github.com/lukman-ss/silukman_file_converter) — File converter
-- [silukman_color_grading](https://github.com/lukman-ss/silukman_color_grading) — Color grading
-- [python-get-image](https://github.com/lukman-ss/python-get-image) — Image retrieval
-- [1-in-a-million](https://github.com/lukman-ss/1-in-a-million) — Python experiment
-- [lab](https://github.com/lukman-ss/lab) — Jupyter Notebook
-- [DE_FINPRO](https://github.com/lukman-ss/DE_FINPRO) — Thesis (Python)
+| Repo | Purpose |
+|------|---------|
+| silukman_image_enhancer | Image enhancement experiments — local desktop application |
+| silukman_image_vectorizer | Image Vectorizer — Python/PySide6 app with headless CLI + GUI batch processing, color-aware vector paths, background removal, comparison controls |
+| silukman_video_enhancer | Video enhancement experiments |
+| silukman_color_grading | Color grading utility |
+| silukman_file_converter | File conversion utility |
+| silukman_ad-free | Ad-free utility tool |
+
+## 📊 Data & Analysis
+
+| Repo | Purpose |
+|------|---------|
+| python-get-image | Image retrieval and fetching utility |
+| lab | Jupyter Notebook experiments and data analysis |
+| 1-in-a-million | Python experiment project |
+| software-engineering-lab | Software engineering lab experiments (Go) |
+
+## 🎓 Thesis
+
+| Repo | Purpose |
+|------|---------|
+| DE_FINPRO | Final project / thesis (Python) — see [Researcher](./Researcher/INDEX.md) |
+
+## 🔄 ETL & Big Data
+
+Building ETL pipelines for data integration and consolidation, big data infrastructure, data warehouse, and automated web scraping for real-time data collection at dibimbing.id.
